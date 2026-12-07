@@ -27,3 +27,13 @@ The Seasonal Naive baseline avoids this issue by mapping days to their counterpa
 3.2
 
 The regression baseline lost because it cannot account for trend shifts. Even though the Naive model doesn't 'see' the weekly cycle, it stays closer to recent data points, which will give it an edge over the regression model that continues in a straight line.
+
+
+
+
+Baseline Method	MAE (Units Off)
+0	2.1 Average	28.588892
+1	2.2 Naive	14.248566
+2	2.3 Seasonal Naive	8.993592
+3	Linear Regression (m * day + c)	14.578890
+
