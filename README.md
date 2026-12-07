@@ -9,3 +9,17 @@ In the 30-day graph, the weekly rise and fall is much easier to see. When all of
 We test the model on data it hasn't trained on to ensure that the model isn't outputting data that it has 'memorized'.
 
 
+
+Baseline Method	MAE (Units Off)
+0	2.1 Average	28.588892
+1	2.2 Naive	14.248566
+2	2.3 Seasonal Naive	8.993592
+Winner: Seasonal Naive (2.3) The Seasonal Naive baseline wins because it is the only one that accounts for the weekly cycle.
+
+The Average baseline completely ignores both the weekly cycle.
+
+The Naive baseline predicts "tomorrow = today", which fails because a weekday value will be used to predict a weekend drop, and vice versa.
+
+The Seasonal Naive baseline avoids this issue by mapping days to their counterpart the week before, taking into account the weekly cycle.
+
+
