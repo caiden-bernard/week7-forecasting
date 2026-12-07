@@ -16,7 +16,7 @@ Baseline Method	MAE (Units Off)
 2	2.3 Seasonal Naive	8.993592
 Winner: Seasonal Naive (2.3) The Seasonal Naive baseline wins because it is the only one that accounts for the weekly cycle.
 
-The Average baseline completely ignores both the weekly cycle.
+The Average baseline completely ignores the weekly cycle.
 
 The Naive baseline predicts "tomorrow = today", which fails because a weekday value will be used to predict a weekend drop, and vice versa.
 
