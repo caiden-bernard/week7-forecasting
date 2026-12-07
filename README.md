@@ -37,3 +37,15 @@ Baseline Method	MAE (Units Off)
 2	2.3 Seasonal Naive	8.993592
 3	Linear Regression (m * day + c)	14.578890
 
+
+
+
+Baseline Method	MAE (Units Off)
+0	2.1 Average	28.588892
+1	2.2 Naive	14.248566
+2	2.3 Seasonal Naive	8.993592
+3	Linear Regression (m * day + c)	14.578890
+4	Linear Regression with Weekday OHE	6.586635
+4.2
+
+The model got to 6.58. Since virtually all of this error is due to random noise, there isn't really room for improvement.
