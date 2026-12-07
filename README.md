@@ -23,3 +23,7 @@ The Naive baseline predicts "tomorrow = today", which fails because a weekday va
 The Seasonal Naive baseline avoids this issue by mapping days to their counterpart the week before, taking into account the weekly cycle.
 
 
+
+3.2
+
+The regression baseline lost because it cannot account for trend shifts. Even though the Naive model doesn't 'see' the weekly cycle, it stays closer to recent data points, which will give it an edge over the regression model that continues in a straight line.
